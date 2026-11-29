@@ -1,0 +1,9 @@
+{
+  "name": "prompt-studio",
+  "label": "Prompt Studio",
+  "description": "SillyTavern-style prompt slots and sampling knobs for Hermes, per profile.",
+  "icon": "Settings",
+  "version": "0.1.0",
+  "tab": { "path": "/prompt-studio", "hidden": true },
+  "api": "plugin_api.py"
+}

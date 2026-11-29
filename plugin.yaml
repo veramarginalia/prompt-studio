@@ -1,0 +1,13 @@
+name: prompt-studio
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+requires_hermes: ">=0.21"
+description: "Prompt Studio: SillyTavern-style prompt slots (Pre-History / System append / Post-History) plus sampling knobs (max output tokens, temperature, top-p), applied at the llm_request wire layer per profile. Desktop panel for hands-on editing, per-model honesty report of what was actually sent. System slot appends to the assembled prompt and never replaces it."
+author: Vera
+license: MIT
+tags: [prompt, system-prompt, sampling, desktop, roleplay, temperature]
+provides_tools: []
+provides_hooks: []
+provides_middleware:
+  - llm_request
