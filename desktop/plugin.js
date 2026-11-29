@@ -191,7 +191,7 @@ function StudioPage({ rest }) {
           'Slots are applied at the wire, per profile. Pre-History and Post-History are free-form injection. The System slot ',
           jsx('b', { children: 'appends' }),
           ' to the assembled prompt (SOUL.md + memory + tools) — a replace would strip tool-calling, so it is not offered.',
-          jsx('br'),
+          jsx('br', {}),
           'Edits land on the next turn; prompt caching stays intact mid-conversation.'
         ]
       }),
